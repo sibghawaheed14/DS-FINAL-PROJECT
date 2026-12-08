@@ -1,0 +1,9 @@
+NAME_INCOME_TYPE,count,defaults,default_rate
+Businessman,7,0,0.0
+Maternity leave,2,0,0.0
+Student,8,0,0.0
+Pensioner,33218,1793,0.053976759588175084
+State servant,13127,763,0.058124476270282624
+Commercial associate,42989,3279,0.07627532624624904
+Working,95140,9056,0.09518604162287156
+Unemployed,15,4,0.26666666666666666

@@ -1,0 +1,11 @@
+data/
+.venv/
+.superpowers/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+*.joblib
+*.log
+tmp/
+reports/smoke/

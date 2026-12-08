@@ -8,7 +8,7 @@ This is the user-approved planned allocation. Each member must confirm actual co
 | sibghawaheed14 | Phases 4-6: OLS/classifier experiments, CV/thresholds/evaluation/odds ratios, final report and repository integration | Cross-review, full reproducibility, final PDF, viva | Pending member confirmation |
 
 ## Git workflow and attribution
-- Member branches are codex/ayeshasaddiqa12345 and codex/sibghawaheed14.
+- Member branches are DS-Proj/ayeshasaddiqa12345 and DS-Proj/sibghawaheed14.
 - Preserve main history; use scoped commits and ordinary merges after verification.
 - The user explicitly authorized both Git author identities. Codex-prepared commits disclose AI assistance and use Codex as committer.
 - Author metadata does not imply a signed commit, a personal login, or independent student completion. Never backdate or fabricate activity.

@@ -1,0 +1,47 @@
+{
+  "train_shape": [
+    307511,
+    122
+  ],
+  "inference_shape": [
+    48744,
+    121
+  ],
+  "target_counts": {
+    "0": 282686,
+    "1": 24825
+  },
+  "files": {
+    "application_test.csv": {
+      "bytes": 26567651,
+      "sha256": "a36161331d839150a67b6216d4de066f543a3b01a34061507d40e76612e0dec8"
+    },
+    "application_train.csv": {
+      "bytes": 166133370,
+      "sha256": "52e96b895b1112e1c853f670e58372719c8441c5ed1c57ac2f7fad559d784f5f"
+    },
+    "HomeCredit_columns_description.csv": {
+      "bytes": 37383,
+      "sha256": "eef7665398228a80f7367c9258220c5fbe1038f3f54094244f354d54e2d4fb03"
+    }
+  },
+  "dictionary_shape": [
+    219,
+    5
+  ],
+  "source": "User-supplied files; stated assignment source is GCR, not independently verified.",
+  "split": {
+    "development": {
+      "rows": 184506,
+      "positive": 14895
+    },
+    "validation": {
+      "rows": 61502,
+      "positive": 4965
+    },
+    "test": {
+      "rows": 61503,
+      "positive": 4965
+    }
+  }
+}

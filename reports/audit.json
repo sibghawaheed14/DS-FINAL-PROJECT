@@ -1,0 +1,53 @@
+{
+  "development_rows": 184506,
+  "development_target_counts": {
+    "0": 169611,
+    "1": 14895
+  },
+  "default_prevalence": 0.08072908198107379,
+  "majority_accuracy": 0.9192709180189262,
+  "raw_duplicate_rows": 0,
+  "development_employment_sentinels": 33225,
+  "development_xna_gender": 2,
+  "extreme_missing_columns": 17,
+  "rare_categories": {
+    "NAME_EDUCATION_TYPE": {
+      "Secondary / secondary special": 131154,
+      "Higher education": 44721,
+      "Incomplete higher": 6270,
+      "Lower secondary": 2272,
+      "Academic degree": 89
+    },
+    "NAME_INCOME_TYPE": {
+      "Pensioner": 33218,
+      "State servant": 13127,
+      "Unemployed": 15,
+      "Student": 8,
+      "Businessman": 7,
+      "Maternity leave": 2
+    },
+    "CODE_GENDER": {
+      "F": 121426,
+      "M": 63078,
+      "XNA": 2
+    },
+    "NAME_HOUSING_TYPE": {
+      "House / apartment": 163753,
+      "With parents": 8888,
+      "Municipal apartment": 6698,
+      "Rented apartment": 2909,
+      "Office apartment": 1576,
+      "Co-op apartment": 682
+    },
+    "ORGANIZATION_TYPE": {
+      "Industry: type 6": 63,
+      "Religion": 53,
+      "Industry: type 13": 41,
+      "Trade: type 4": 38,
+      "Trade: type 5": 29,
+      "Industry: type 8": 16
+    }
+  },
+  "missingness_caveat": "Associations cannot prove MCAR/MAR; structural mechanisms are hypotheses supported by conditional absence patterns.",
+  "statistical_caveat": "Large n can make small effects significant. Chi-square approximation is weaker for sparse expected cells; inspect minimum_expected_count. BH adjustment controls the tested family."
+}

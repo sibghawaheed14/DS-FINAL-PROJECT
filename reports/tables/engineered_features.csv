@@ -1,0 +1,9 @@
+feature,justification
+CREDIT_INCOME_RATIO,Credit / annual income; repayment burden proxy.
+ANNUITY_INCOME_RATIO,Annuity / annual income; scheduled-payment burden.
+CREDIT_ANNUITY_RATIO,"Credit / annuity; approximate repayment-duration proxy, not a contractual term."
+EMPLOYMENT_AGE_RATIO,Employment years / age; career-duration proxy.
+INCOME_PER_PERSON,Income / family members; household resource proxy.
+CHILDREN_FAMILY_RATIO,Children / family members; dependency proxy.
+EXT_SCORE_MEAN,Mean available external credit score; preserves all-missing as unknown.
+EXT_SCORE_COUNT,Count of observed external scores; coverage indicator.

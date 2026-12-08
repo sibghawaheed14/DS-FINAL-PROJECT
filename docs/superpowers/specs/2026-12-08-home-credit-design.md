@@ -1,6 +1,6 @@
 # Home Credit Default Risk: project design
 
-Date: 2026-12-08. Status: proposed for approval before implementation.
+Date: 2026-12-08. Status: approved by the user on 2026-12-08.
 Repository: https://github.com/sibghawaheed14/DS-FINAL-PROJECT
 
 ## Intent and scope
@@ -13,7 +13,7 @@ The assignment PDF supplies project requirements; it is reference material, not 
 2. Notebook-only workflow: simpler initially, but fails the explicit modular-script requirement and is harder to rerun and test.
 3. Full web application: adds work unrelated to the assignment and does not replace the required analysis deliverables.
 
-The recommended first approach is the assistant's proposal, pending user approval. Python, scikit-learn, pandas, scipy, matplotlib/seaborn, statsmodels, nbformat/nbclient, and reportlab will be used with pinned versions. An isolated local environment will avoid altering global Python packages.
+The recommended first approach is the assistant's proposal, approved by the user. Python, scikit-learn, pandas, scipy, matplotlib/seaborn, statsmodels, nbformat/nbclient, and reportlab will be used with pinned versions. An isolated local environment will avoid altering global Python packages.
 
 ## Inputs and verified starting state
 - application_train.csv: 307,511 data rows, 122 columns; source is the supplied local Temp file.
@@ -54,7 +54,7 @@ Extract coefficient names and odds ratios from the best validation-selected logi
 ## Phase 6: deliverables and equal work allocation
 Ayesha leads Phase 1 cleaning, Phase 2 EDA/statistical testing, Phase 3 features/preprocessing, and corresponding notebook/report sections. Sibgha leads Phase 4 experiments, Phase 5 evaluation/explanations, and Phase 6 report/reproducibility integration. Both review the other half, verify the complete pipeline, and prepare for viva. The work-distribution page must label this as planned until each member confirms actual work.
 
-Branches: codex/ayeshasaddiqa12345 and codex/sibghawaheed14. Preserve remote history, make meaningful scoped commits using user-authorized Git identities, disclose AI assistance in commit bodies and documentation, and integrate only tested work. Author metadata is not a signed login or proof of independent student activity. Do not backdate or fabricate historic commits. Do not force push main.
+Branches: DS-Proj/ayeshasaddiqa12345 and DS-Proj/sibghawaheed14. Preserve remote history, make meaningful scoped commits using user-authorized Git identities, disclose AI assistance in commit bodies and documentation, and integrate only tested work. Author metadata is not a signed login or proof of independent student activity. Do not backdate or fabricate historic commits. Do not force push main.
 
 Deliver pinned requirements.txt, README with setup/GCR download directions and actual final leaderboard, executed notebooks, modular scripts, generated evidence, consolidated PDF, viva outline, and a local submission manifest with ignored cleaned-data paths. External classroom submission, confirmation of actual equal contributions, and live viva are explicitly outstanding human actions.
 
@@ -62,4 +62,4 @@ Deliver pinned requirements.txt, README with setup/GCR download directions and a
 Require split disjointness and class-preservation checks; tests that held-out perturbations cannot alter learned preprocessing; deterministic sentinel/ratio checks; unseen-category inference; probability bounds for classifiers; actual five-fold coverage; notebook execution; full-run metadata and input hashes; no tracked raw data; and complete PDF text plus visual inspection. The report, README, and leaderboard must agree numerically. Preserve run logs and a requirement-to-evidence matrix. Every incomplete item remains visibly incomplete.
 
 ## Risks and decisions left to implementation
-Full 307,511-row cross-validation can take substantial CPU time and memory. Use sparse features and bounded forest/search sizes; report actual compute limits instead of inventing results. Install only needed dependencies. Pending decisions: user approval of this architecture; member confirmation of actual contribution; authenticated GitHub write access. No code implementation or dependency installation begins before the design is approved.
+Full 307,511-row cross-validation can take substantial CPU time and memory. Use sparse features and bounded forest/search sizes; report actual compute limits instead of inventing results. Install only needed dependencies. User design approval and GitHub write access are confirmed. Members must still confirm their actual contributions. The user approved implementation on 2026-12-08.

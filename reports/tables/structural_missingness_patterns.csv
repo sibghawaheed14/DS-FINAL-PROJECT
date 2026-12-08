@@ -1,0 +1,5 @@
+condition,n,own_car_age_missing,occupation_missing
+FLAG_OWN_CAR=N,121848,1.0,
+FLAG_OWN_CAR=Y,62658,7.979826997350698e-05,
+employment_sentinel=False,151281,,0.16306079415128139
+employment_sentinel=True,33225,,0.9999699021820918
